@@ -126,7 +126,7 @@
 
 
 
-## Direct Messages (`NOT MVP`)
+## Direct Messages
 
 ### READ the list of users interacted with me
 * As a logged in user, I want to be able to see all the users interacted with me
