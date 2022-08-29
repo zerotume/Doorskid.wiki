@@ -34,7 +34,7 @@
 * Server members can remove their messages sent to a channel.
 * Server owner can edit or remove any message in their server channel.
 
-## Bonus: Direct Message
+## 6: Direct Message
 * User can read a list of the other users have interacted with the current user.
 * User can send (and of course receive) direct message to any other user.
 * User can edit a message sent to another one.
