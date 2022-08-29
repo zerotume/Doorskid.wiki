@@ -1,0 +1,1 @@
+![dbSchema](https://github.com/zerotume/Doorskid/blob/master/dbSchema.JPG?raw=true)
