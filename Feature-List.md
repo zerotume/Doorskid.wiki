@@ -39,3 +39,6 @@
 * User can send (and of course receive) direct message to any other user.
 * User can edit a message sent to another one.
 * User can delete a message sent to another one.
+
+## Bonus: Emoji/Markdown Keyboard
+## Bonus: Search feature
